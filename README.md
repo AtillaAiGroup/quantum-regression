@@ -1,5 +1,10 @@
 # Quantum Regression: Variational Circuits, Quantum Kernels and Hybrid Ensembles under Noise
 
+![Measured results](docs/assets/results.svg)
+
+![Architecture](docs/assets/architecture.svg)
+
+
 [![CI](https://github.com/AtillaAiGroup/quantum-regression/actions/workflows/ci.yml/badge.svg)](https://github.com/AtillaAiGroup/quantum-regression/actions/workflows/ci.yml)
 ![Python](https://img.shields.io/badge/python-%E2%89%A53.10-blue)
 ![Dependencies](https://img.shields.io/badge/dependencies-zero-brightgreen)

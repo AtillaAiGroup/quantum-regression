@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "Quantum Regression: Variational Circuits, Quantum Kernels and Hybrid Ensembles under Noise"
+authors:
+  - name: "AtillAI"
+    website: "https://atillai.ir"
+version: "0.1.0"
+date-released: "2026-12-13"
+url: "https://github.com/AtillaAiGroup/quantum-regression"
+license: MIT
+keywords:
+  - quantum machine learning
+  - variational quantum regressor
+  - quantum kernel
+  - barren plateau

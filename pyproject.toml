@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "quantum-regression"
+version = "0.1.0"
+description = "Variational quantum regression, quantum kernels and hybrid ensembles vs classical baselines — exact simulation, stdlib only"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "AtillAI" }]
+keywords = ["quantum-machine-learning", "variational-quantum-regressor",
+            "quantum-kernel", "barren-plateau", "qml", "regression"]
+dependencies = []
+
+[project.scripts]
+quantum-regression = "quantum_regression.cli:main"
+
+[project.urls]
+Homepage = "https://atillai.ir"
+Repository = "https://github.com/AtillaAiGroup/quantum-regression"
+
+[tool.setuptools.packages.find]
+where = ["src"]

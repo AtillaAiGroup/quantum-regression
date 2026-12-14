@@ -1,37 +1,84 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" role="img">
-<rect width="1200" height="675" fill="#FFFFFF"/>
-<rect x="0" y="0" width="1200" height="10" fill="#F97316"/>
-<text x="56" y="64" font-family="Inter,Arial,sans-serif" font-size="34" font-weight="700" fill="#1F2937">Quantum regression — architecture</text>
-<text x="56" y="98" font-family="Inter,Arial,sans-serif" font-size="19" fill="#6B7280">Exact simulation · variational + kernel + hybrid ensemble</text>
-<rect x="56.0" y="210" width="200" height="190" rx="18" fill="#FFEDD5" stroke="#F97316" stroke-width="2"/>
-<text x="156.0" y="248" text-anchor="middle" font-family="Inter,Arial" font-size="21" font-weight="700" fill="#1F2937">Regression task</text>
-<text x="156.0" y="280" text-anchor="middle" font-family="Inter,Arial" font-size="16" fill="#6B7280">sine · interaction</text>
-<text x="156.0" y="305" text-anchor="middle" font-family="Inter,Arial" font-size="16" fill="#6B7280">radial · friedman</text>
-<text x="156.0" y="330" text-anchor="middle" font-family="Inter,Arial" font-size="16" fill="#6B7280">known ground truth</text>
-<defs><marker id="ah" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L8,3 L0,6 Z" fill="#EA580C"/></marker></defs><line x1="262.0" y1="305" x2="270.0" y2="305" stroke="#EA580C" stroke-width="3" marker-end="url(#ah)"/>
-<rect x="278.0" y="210" width="200" height="190" rx="18" fill="#FFFFFF" stroke="#F97316" stroke-width="2"/>
-<text x="378.0" y="248" text-anchor="middle" font-family="Inter,Arial" font-size="21" font-weight="700" fill="#1F2937">Quantum models</text>
-<text x="378.0" y="280" text-anchor="middle" font-family="Inter,Arial" font-size="16" fill="#6B7280">VQR re-uploading</text>
-<text x="378.0" y="305" text-anchor="middle" font-family="Inter,Arial" font-size="16" fill="#6B7280">ZZ / IQP kernels</text>
-<text x="378.0" y="330" text-anchor="middle" font-family="Inter,Arial" font-size="16" fill="#6B7280">parameter-shift</text>
-<defs><marker id="ah" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L8,3 L0,6 Z" fill="#EA580C"/></marker></defs><line x1="484.0" y1="305" x2="492.0" y2="305" stroke="#EA580C" stroke-width="3" marker-end="url(#ah)"/>
-<rect x="500.0" y="210" width="200" height="190" rx="18" fill="#FFFFFF" stroke="#F97316" stroke-width="2"/>
-<text x="600.0" y="248" text-anchor="middle" font-family="Inter,Arial" font-size="21" font-weight="700" fill="#1F2937">Classical</text>
-<text x="600.0" y="280" text-anchor="middle" font-family="Inter,Arial" font-size="16" fill="#6B7280">ridge</text>
-<text x="600.0" y="305" text-anchor="middle" font-family="Inter,Arial" font-size="16" fill="#6B7280">RBF kernel ridge</text>
-<text x="600.0" y="330" text-anchor="middle" font-family="Inter,Arial" font-size="16" fill="#6B7280">same splits</text>
-<defs><marker id="ah" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L8,3 L0,6 Z" fill="#EA580C"/></marker></defs><line x1="706.0" y1="305" x2="714.0" y2="305" stroke="#EA580C" stroke-width="3" marker-end="url(#ah)"/>
-<rect x="722.0" y="210" width="200" height="190" rx="18" fill="#FFFFFF" stroke="#F97316" stroke-width="2"/>
-<text x="822.0" y="248" text-anchor="middle" font-family="Inter,Arial" font-size="21" font-weight="700" fill="#1F2937">Hybrid</text>
-<text x="822.0" y="280" text-anchor="middle" font-family="Inter,Arial" font-size="16" fill="#6B7280">validation simplex</text>
-<text x="822.0" y="305" text-anchor="middle" font-family="Inter,Arial" font-size="16" fill="#6B7280">blend weights</text>
-<text x="822.0" y="330" text-anchor="middle" font-family="Inter,Arial" font-size="16" fill="#6B7280">quantum + classical</text>
-<defs><marker id="ah" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L8,3 L0,6 Z" fill="#EA580C"/></marker></defs><line x1="928.0" y1="305" x2="936.0" y2="305" stroke="#EA580C" stroke-width="3" marker-end="url(#ah)"/>
-<rect x="944.0" y="210" width="200" height="190" rx="18" fill="#FFEDD5" stroke="#F97316" stroke-width="2"/>
-<text x="1044.0" y="248" text-anchor="middle" font-family="Inter,Arial" font-size="21" font-weight="700" fill="#1F2937">Diagnostics</text>
-<text x="1044.0" y="280" text-anchor="middle" font-family="Inter,Arial" font-size="16" fill="#6B7280">depolarizing noise</text>
-<text x="1044.0" y="305" text-anchor="middle" font-family="Inter,Arial" font-size="16" fill="#6B7280">barren plateau</text>
-<text x="1044.0" y="330" text-anchor="middle" font-family="Inter,Arial" font-size="16" fill="#6B7280">density matrix</text><rect x="56" y="500" width="1088" height="84" rx="16" fill="#FFF7ED"/><text x="600" y="538" text-anchor="middle" font-family="Inter,Arial" font-size="19" fill="#1F2937">No quantum-advantage claim — inspectable, reproducible reference implementation</text><text x="600" y="568" text-anchor="middle" font-family="Inter,Arial" font-size="17" fill="#6B7280">Statevector + density-matrix simulators from scratch</text>
-<text x="56" y="647" font-family="Inter,Arial,sans-serif" font-size="16" fill="#6B7280">Measured results from README · AtillAI · atillai.ir</text>
-<text x="1144" y="647" text-anchor="end" font-family="Inter,Arial,sans-serif" font-size="16" font-weight="700" fill="#EA580C">AtillAI</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="760" viewBox="0 0 1280 760" role="img">
+<title>Circuit schematic — VQR, kernels, hybrid</title>
+<defs><pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#3fd2e6" stroke-width="0.7" opacity="0.10"/></pattern><pattern id="grid2" width="200" height="200" patternUnits="userSpaceOnUse"><path d="M200 0H0V200" fill="none" stroke="#3fd2e6" stroke-width="1" opacity="0.14"/></pattern><marker id="arr" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#3fd2e6"/></marker><marker id="arrA" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#f0b84a"/></marker></defs>
+<rect width="1280" height="760" fill="#07121f"/>
+<rect width="1280" height="760" fill="url(#grid)"/>
+<rect width="1280" height="760" fill="url(#grid2)"/>
+<ellipse cx="1080" cy="90" rx="260" ry="60" fill="#eef4f2" opacity="0.022"/>
+<ellipse cx="180" cy="690" rx="300" ry="55" fill="#eef4f2" opacity="0.018"/>
+<ellipse cx="640" cy="380" rx="420" ry="90" fill="#eef4f2" opacity="0.012"/>
+<rect x="22" y="22" width="1236" height="716" fill="none" stroke="#eef4f2" stroke-width="1.6" stroke-dasharray="7 6" opacity="0.55"/>
+<text x="56" y="72" font-family="Georgia,'Times New Roman',serif" font-size="37" fill="#eef4f2">Circuit schematic — VQR, kernels, hybrid</text>
+<path d="M56 88 q 150 -4 300 0 t 300 0" fill="none" stroke="#f0b84a" stroke-width="2.4" opacity="0.85"/>
+<text x="56" y="114" font-family="'DejaVu Sans Mono','Courier New',monospace" font-size="15.5" fill="#8fe8f2">statevector simulator · Ry encoding + trainable Ry(θ) + CNOT ring · &lt;Z&gt; readout</text>
+<text x="1224" y="66" text-anchor="end" font-family="'DejaVu Sans Mono','Courier New',monospace" font-size="14" fill="#9fb6c4">quantum-regression</text>
+<text x="1224" y="88" text-anchor="end" font-family="Georgia,'Times New Roman',serif" font-style="italic" font-size="15" fill="#5f7d90">exact simulation · no advantage claimed</text>
+<rect x="56" y="140" width="1168" height="372" fill="#0a1a2c" fill-opacity="0.55" stroke="#eef4f2" stroke-width="1.4" stroke-dasharray="6 5" opacity="0.95"/>
+<text x="80.0" y="172.0" text-anchor="start" font-family="Georgia,'Times New Roman',serif" font-size="19" fill="#eef4f2" font-style="italic" opacity="1">A · variational quantum regressor (one layer shown; × 4 layers)</text>
+<text x="84.0" y="234.0" text-anchor="start" font-family="'DejaVu Sans Mono','Courier New',monospace" font-size="17" fill="#8fe8f2" font-weight="bold" opacity="1">q0</text>
+<text x="84.0" y="268.0" text-anchor="start" font-family="'DejaVu Sans Mono','Courier New',monospace" font-size="15" fill="#9fb6c4" opacity="1">|0⟩</text>
+<line x1="128" y1="248" x2="872" y2="248" stroke="#eef4f2" stroke-width="2" opacity="0.85"/>
+<text x="84.0" y="324.0" text-anchor="start" font-family="'DejaVu Sans Mono','Courier New',monospace" font-size="17" fill="#8fe8f2" font-weight="bold" opacity="1">q1</text>
+<text x="84.0" y="358.0" text-anchor="start" font-family="'DejaVu Sans Mono','Courier New',monospace" font-size="15" fill="#9fb6c4" opacity="1">|0⟩</text>
+<line x1="128" y1="338" x2="872" y2="338" stroke="#eef4f2" stroke-width="2" opacity="0.85"/>
+<text x="84.0" y="414.0" text-anchor="start" font-family="'DejaVu Sans Mono','Courier New',monospace" font-size="17" fill="#8fe8f2" font-weight="bold" opacity="1">q2</text>
+<text x="84.0" y="448.0" text-anchor="start" font-family="'DejaVu Sans Mono','Courier New',monospace" font-size="15" fill="#9fb6c4" opacity="1">|0⟩</text>
+<line x1="128" y1="428" x2="872" y2="428" stroke="#eef4f2" stroke-width="2" opacity="0.85"/>
+<text x="300.0" y="202.0" text-anchor="middle" font-family="'DejaVu Sans Mono','Courier New',monospace" font-size="14.5" fill="#8fe8f2" opacity="1">1 · data re-uploading</text>
+<text x="548.0" y="202.0" text-anchor="middle" font-family="'DejaVu Sans Mono','Courier New',monospace" font-size="14.5" fill="#ffd98a" opacity="1">2 · trainable</text>
+<text x="700.0" y="202.0" text-anchor="middle" font-family="'DejaVu Sans Mono','Courier New',monospace" font-size="14.5" fill="#ffd98a" opacity="1">3 · CNOT ring</text>
+<text x="828.0" y="202.0" text-anchor="middle" font-family="'DejaVu Sans Mono','Courier New',monospace" font-size="14.5" fill="#8fe8f2" opacity="1">4 · readout</text>
+<rect x="196" y="224" width="108" height="48" rx="4" fill="#3fd2e6" fill-opacity="0.12" stroke="#3fd2e6" stroke-width="2"/><text x="250.0" y="253.8" text-anchor="middle" font-family="'DejaVu Sans Mono','Courier New',monospace" font-size="16" fill="#eef4f2" opacity="1">Ry(0.8x0)</text>
+<rect x="196" y="314" width="108" height="48" rx="4" fill="#3fd2e6" fill-opacity="0.12" stroke="#3fd2e6" stroke-width="2"/><text x="250.0" y="343.8" text-anchor="middle" font-family="'DejaVu Sans Mono','Courier New',monospace" font-size="16" fill="#eef4f2" opacity="1">Ry(0.8x1)</text>
+<rect x="196" y="404" width="108" height="48" rx="4" fill="#3fd2e6" fill-opacity="0.12" stroke="#3fd2e6" stroke-width="2"/><text x="250.0" y="433.8" text-anchor="middle" font-family="'DejaVu Sans Mono','Courier New',monospace" font-size="16" fill="#eef4f2" opacity="1">Ry(0.8x2)</text>
+<rect x="352" y="224" width="108" height="48" rx="4" fill="#3fd2e6" fill-opacity="0.12" stroke="#3fd2e6" stroke-width="2"/><text x="406.0" y="253.8" text-anchor="middle" font-family="'DejaVu Sans Mono','Courier New',monospace" font-size="16" fill="#eef4f2" opacity="1">Ry(0.8x0)</text>
+<rect x="352" y="314" width="108" height="48" rx="4" fill="#3fd2e6" fill-opacity="0.12" stroke="#3fd2e6" stroke-width="2"/><text x="406.0" y="343.8" text-anchor="middle" font-family="'DejaVu Sans Mono','Courier New',monospace" font-size="16" fill="#eef4f2" opacity="1">Ry(0.8x1)</text>
+<rect x="352" y="404" width="108" height="48" rx="4" fill="#3fd2e6" fill-opacity="0.12" stroke="#3fd2e6" stroke-width="2"/><text x="406.0" y="433.8" text-anchor="middle" font-family="'DejaVu Sans Mono','Courier New',monospace" font-size="16" fill="#eef4f2" opacity="1">Ry(0.8x2)</text>
+<text x="330.0" y="262.0" text-anchor="middle" font-family="'DejaVu Sans Mono','Courier New',monospace" font-size="22" fill="#9fb6c4" opacity="1">⋯</text>
+<path d="M196 472 V484 H460 V472" fill="none" stroke="#3fd2e6" stroke-width="1.6" stroke-dasharray="5 4"/>
+<text x="328.0" y="504.0" text-anchor="middle" font-family="Georgia,'Times New Roman',serif" font-size="13.5" fill="#8fe8f2" font-style="italic" opacity="1">re-encode x every layer</text>
+<rect x="500" y="224" width="96" height="48" rx="4" fill="#f0b84a" fill-opacity="0.12" stroke="#f0b84a" stroke-width="2"/><text x="548.0" y="254.5" text-anchor="middle" font-family="Georgia,'Times New Roman',serif" font-size="18" fill="#eef4f2" font-style="italic" opacity="1">Ry(θ₀)</text>
+<rect x="500" y="314" width="96" height="48" rx="4" fill="#f0b84a" fill-opacity="0.12" stroke="#f0b84a" stroke-width="2"/><text x="548.0" y="344.5" text-anchor="middle" font-family="Georgia,'Times New Roman',serif" font-size="18" fill="#eef4f2" font-style="italic" opacity="1">Ry(θ₁)</text>
+<rect x="500" y="404" width="96" height="48" rx="4" fill="#f0b84a" fill-opacity="0.12" stroke="#f0b84a" stroke-width="2"/><text x="548.0" y="434.5" text-anchor="middle" font-family="Georgia,'Times New Roman',serif" font-size="18" fill="#eef4f2" font-style="italic" opacity="1">Ry(θ₂)</text>
+<path d="M500 472 V484 H596 V472" fill="none" stroke="#f0b84a" stroke-width="1.6" stroke-dasharray="5 4"/>
+<text x="548.0" y="504.0" text-anchor="middle" font-family="Georgia,'Times New Roman',serif" font-size="13.5" fill="#ffd98a" font-style="italic" opacity="1">∂/∂θ param-shift</text>
+<line x1="648" y1="248" x2="648" y2="338" stroke="#eef4f2" stroke-width="2"/><circle cx="648" cy="248" r="6" fill="#f0b84a"/><circle cx="648" cy="338" r="13" fill="#07121f" stroke="#f0b84a" stroke-width="2.2"/><path d="M635 338 H661 M648 325 V351" stroke="#f0b84a" stroke-width="2.2"/>
+<line x1="700" y1="338" x2="700" y2="428" stroke="#eef4f2" stroke-width="2"/><circle cx="700" cy="338" r="6" fill="#f0b84a"/><circle cx="700" cy="428" r="13" fill="#07121f" stroke="#f0b84a" stroke-width="2.2"/><path d="M687 428 H713 M700 415 V441" stroke="#f0b84a" stroke-width="2.2"/>
+<path d="M752 428 V356 A 18 18 0 0 1 752 320 V248" fill="none" stroke="#eef4f2" stroke-width="2"/>
+<circle cx="752" cy="428" r="6" fill="#f0b84a"/>
+<circle cx="752" cy="248" r="13" fill="#07121f" stroke="#f0b84a" stroke-width="2.2"/>
+<path d="M739 248 H765 M752 235 V261" stroke="#f0b84a" stroke-width="2.2"/>
+<text x="700.0" y="504.0" text-anchor="middle" font-family="Georgia,'Times New Roman',serif" font-size="13.5" fill="#ffd98a" font-style="italic" opacity="1">ring q0→q1→q2→q0</text>
+<rect x="792" y="224" width="80" height="48" rx="4" fill="#3fd2e6" fill-opacity="0.12" stroke="#3fd2e6" stroke-width="2"/><text x="832.0" y="254.1" text-anchor="middle" font-family="'DejaVu Sans Mono','Courier New',monospace" font-size="17" fill="#eef4f2" opacity="1">&lt;Z0&gt;</text>
+<rect x="792" y="314" width="80" height="48" rx="4" fill="#3fd2e6" fill-opacity="0.12" stroke="#3fd2e6" stroke-width="2"/><text x="832.0" y="344.1" text-anchor="middle" font-family="'DejaVu Sans Mono','Courier New',monospace" font-size="17" fill="#eef4f2" opacity="1">&lt;Z1&gt;</text>
+<rect x="792" y="404" width="80" height="48" rx="4" fill="#3fd2e6" fill-opacity="0.12" stroke="#3fd2e6" stroke-width="2"/><text x="832.0" y="434.1" text-anchor="middle" font-family="'DejaVu Sans Mono','Courier New',monospace" font-size="17" fill="#eef4f2" opacity="1">&lt;Z2&gt;</text>
+<path d="M872 248 C 905 248, 905 338, 924 338" fill="none" stroke="#3fd2e6" stroke-width="1.7" stroke-dasharray="5 4"/>
+<path d="M872 338 C 905 338, 905 338, 924 338" fill="none" stroke="#3fd2e6" stroke-width="1.7" stroke-dasharray="5 4"/>
+<path d="M872 428 C 905 428, 905 338, 924 338" fill="none" stroke="#3fd2e6" stroke-width="1.7" stroke-dasharray="5 4"/>
+<rect x="928" y="282" width="268" height="112" rx="5" fill="#f0b84a" fill-opacity="0.08" stroke="#f0b84a" stroke-width="1.8"/><text x="1062.0" y="332.5" text-anchor="middle" font-family="'DejaVu Sans Mono','Courier New',monospace" font-size="18" fill="#eef4f2" opacity="1">ŷ = a·mean_q&lt;Z_q&gt; + b</text><text x="1062.0" y="353.5" text-anchor="middle" font-family="'DejaVu Sans Mono','Courier New',monospace" font-size="13.5" fill="#9fb6c4" opacity="1">classical affine head (a, b)</text>
+<text x="1062.0" y="262.0" text-anchor="middle" font-family="Georgia,'Times New Roman',serif" font-size="13.5" fill="#9fb6c4" font-style="italic" opacity="1">Adam · 3 restarts</text>
+<line x1="1062" y1="394" x2="1062" y2="438" stroke="#f0b84a" stroke-width="1.9" marker-end="url(#arrA)"/>
+<text x="1062.0" y="462.0" text-anchor="middle" font-family="Georgia,'Times New Roman',serif" font-size="16" fill="#ffd98a" font-style="italic" opacity="1">prediction ŷ</text>
+<rect x="56" y="532" width="572" height="180" fill="#0a1a2c" fill-opacity="0.55" stroke="#eef4f2" stroke-width="1.4" stroke-dasharray="6 5"/>
+<rect x="652" y="532" width="572" height="180" fill="#0a1a2c" fill-opacity="0.55" stroke="#eef4f2" stroke-width="1.4" stroke-dasharray="6 5"/>
+<text x="80.0" y="566.0" text-anchor="start" font-family="Georgia,'Times New Roman',serif" font-size="19" fill="#eef4f2" font-style="italic" opacity="1">B · quantum-kernel ridge</text>
+<text x="676.0" y="566.0" text-anchor="start" font-family="Georgia,'Times New Roman',serif" font-size="19" fill="#eef4f2" font-style="italic" opacity="1">C · hybrid ensemble</text>
+<rect x="80" y="580" width="62" height="60" rx="5" fill="#3fd2e6" fill-opacity="0.08" stroke="#3fd2e6" stroke-width="1.8"/><text x="111.0" y="615.0" text-anchor="middle" font-family="'DejaVu Sans Mono','Courier New',monospace" font-size="20" fill="#eef4f2" opacity="1">x</text>
+<line x1="144" y1="610" x2="166" y2="610" stroke="#3fd2e6" stroke-width="1.9" marker-end="url(#arr)"/>
+<rect x="168" y="576" width="150" height="68" rx="5" fill="#3fd2e6" fill-opacity="0.08" stroke="#3fd2e6" stroke-width="1.8"/><text x="243.0" y="604.5" text-anchor="middle" font-family="'DejaVu Sans Mono','Courier New',monospace" font-size="18" fill="#eef4f2" opacity="1">|φ(x)⟩</text><text x="243.0" y="625.5" text-anchor="middle" font-family="'DejaVu Sans Mono','Courier New',monospace" font-size="13" fill="#9fb6c4" opacity="1">ZZ / IQP map</text>
+<line x1="320" y1="610" x2="342" y2="610" stroke="#3fd2e6" stroke-width="1.9" marker-end="url(#arr)"/>
+<rect x="344" y="576" width="150" height="68" rx="5" fill="#f0b84a" fill-opacity="0.08" stroke="#f0b84a" stroke-width="1.8"/><text x="419.0" y="604.5" text-anchor="middle" font-family="'DejaVu Sans Mono','Courier New',monospace" font-size="16.5" fill="#eef4f2" opacity="1">K = |⟨φ|φ′⟩|²</text><text x="419.0" y="625.5" text-anchor="middle" font-family="'DejaVu Sans Mono','Courier New',monospace" font-size="13" fill="#9fb6c4" opacity="1">fidelity Gram</text>
+<line x1="496" y1="610" x2="518" y2="610" stroke="#3fd2e6" stroke-width="1.9" marker-end="url(#arr)"/>
+<rect x="520" y="576" width="92" height="68" rx="5" fill="#3fd2e6" fill-opacity="0.08" stroke="#3fd2e6" stroke-width="1.8"/><text x="566.0" y="604.5" text-anchor="middle" font-family="'DejaVu Sans Mono','Courier New',monospace" font-size="16" fill="#eef4f2" opacity="1">ridge</text><text x="566.0" y="625.5" text-anchor="middle" font-family="'DejaVu Sans Mono','Courier New',monospace" font-size="13" fill="#9fb6c4" opacity="1">λ = 0.05</text>
+<text x="342.0" y="694.0" text-anchor="middle" font-family="Georgia,'Times New Roman',serif" font-size="13" fill="#5f7d90" font-style="italic" opacity="1">dual solve by Gaussian elimination · input scale 0.5</text>
+<rect x="676" y="580" width="196" height="30" rx="5" fill="#3fd2e6" fill-opacity="0.08" stroke="#3fd2e6" stroke-width="1.8"/><text x="774.0" y="600.0" text-anchor="middle" font-family="'DejaVu Sans Mono','Courier New',monospace" font-size="14.5" fill="#eef4f2" opacity="1">RBF kernel ridge</text>
+<path d="M872 596 C 905 596, 905 628, 932 628" fill="none" stroke="#3fd2e6" stroke-width="1.7" stroke-dasharray="5 4"/>
+<rect x="676" y="617" width="196" height="30" rx="5" fill="#6fe3c1" fill-opacity="0.08" stroke="#6fe3c1" stroke-width="1.8"/><text x="774.0" y="637.0" text-anchor="middle" font-family="'DejaVu Sans Mono','Courier New',monospace" font-size="14.5" fill="#eef4f2" opacity="1">Q-kernel IQP</text>
+<path d="M872 633 C 905 633, 905 628, 932 628" fill="none" stroke="#6fe3c1" stroke-width="1.7" stroke-dasharray="5 4"/>
+<rect x="676" y="654" width="196" height="30" rx="5" fill="#f0b84a" fill-opacity="0.08" stroke="#f0b84a" stroke-width="1.8"/><text x="774.0" y="674.0" text-anchor="middle" font-family="'DejaVu Sans Mono','Courier New',monospace" font-size="14.5" fill="#eef4f2" opacity="1">VQR (circuit A)</text>
+<path d="M872 670 C 905 670, 905 628, 932 628" fill="none" stroke="#f0b84a" stroke-width="1.7" stroke-dasharray="5 4"/>
+<rect x="936" y="594" width="168" height="68" rx="5" fill="#f0b84a" fill-opacity="0.08" stroke="#f0b84a" stroke-width="1.8"/><text x="1020.0" y="622.5" text-anchor="middle" font-family="'DejaVu Sans Mono','Courier New',monospace" font-size="18" fill="#eef4f2" opacity="1">Σ wₖ ŷₖ</text><text x="1020.0" y="643.5" text-anchor="middle" font-family="'DejaVu Sans Mono','Courier New',monospace" font-size="12.5" fill="#9fb6c4" opacity="1">weights on validation</text>
+<line x1="1106" y1="628" x2="1134" y2="628" stroke="#f0b84a" stroke-width="1.9" marker-end="url(#arrA)"/>
+<text x="1168.0" y="635.0" text-anchor="middle" font-family="Georgia,'Times New Roman',serif" font-size="24" fill="#ffd98a" font-style="italic" opacity="1">ŷ</text>
+<text x="938.0" y="703.0" text-anchor="middle" font-family="Georgia,'Times New Roman',serif" font-size="13" fill="#5f7d90" font-style="italic" opacity="1">simplex grid (step 0.1) · quantum member earns weight on radial, friedman</text>
 </svg>
